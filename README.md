@@ -1,1 +1,1 @@
-# Ai_and_mahcine_learning
+# Ai_and_machine_learning
