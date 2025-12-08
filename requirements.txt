@@ -1,0 +1,41 @@
+# Requirements for Optimized AI/ML Project
+# Python 3.8+
+
+# Core ML/DL frameworks
+tensorflow>=2.10.0
+numpy>=1.21.0
+scikit-learn>=1.0.0
+
+# Image processing
+Pillow>=9.0.0
+matplotlib>=3.5.0
+
+# Jupyter and notebook tools
+jupyter>=1.0.0
+notebook>=6.4.0
+ipython>=7.30.0
+
+# Notebook optimization tools
+nbstripout>=0.6.0
+nbconvert>=6.5.0
+nbformat>=5.4.0
+
+# Optional: Better notebook diffs
+nbdime>=3.1.0
+
+# Development tools
+black>=22.0.0  # Code formatting
+flake8>=4.0.0  # Linting
+
+# Optional: Progress bars for data loading
+tqdm>=4.62.0
+
+# Optional: TensorBoard for training visualization
+tensorboard>=2.10.0
+
+# Optional: Model optimization
+tensorflow-model-optimization>=0.7.0
+
+# Optional: GPU support (uncomment if using NVIDIA GPU)
+# tensorflow-gpu>=2.10.0
+# cuda-python>=11.7.0
