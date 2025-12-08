@@ -1,0 +1,26 @@
+# Jupyter Notebook Configuration for nbstripout
+# This file can be used to configure what gets stripped from notebooks
+
+[nbstripout]
+# Strip all output cells
+drop_empty_cells = True
+drop_tagged_cells = True
+
+# Keep cell execution counts (set to False to remove)
+keep_count = False
+
+# Keep output for specific cell tags (useful for documentation)
+# keep_output_tags = ["keep_output"]
+
+# Strip metadata
+strip_init_cells = True
+
+# Extra keys to strip from metadata
+extra_keys = 
+    metadata.kernel_spec
+    metadata.language_info.version
+    metadata.toc
+    metadata.notify_time
+    metadata.varInspector
+    cell.metadata.heading_collapsed
+    cell.metadata.hidden
